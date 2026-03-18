@@ -1,0 +1,112 @@
+[
+  {
+    "id": 101,
+    "name": "Abir Hasan",
+    "marks": {
+      "Math": 85,
+      "English": 78,
+      "Science": 92
+    },
+    "total": 255,
+    "status": "Pass"
+  },
+  {
+    "id": 102,
+    "name": "Saira Akter",
+    "marks": {
+      "Math": 92,
+      "English": 88,
+      "Science": 95
+    },
+    "total": 275,
+    "status": "Pass"
+  },
+  {
+    "id": 103,
+    "name": "Tanvir Ahmed",
+    "marks": {
+      "Math": 45,
+      "English": 52,
+      "Science": 48
+    },
+    "total": 145,
+    "status": "Pass"
+  },
+  {
+    "id": 104,
+    "name": "Mehnaz Islam",
+    "marks": {
+      "Math": 76,
+      "English": 81,
+      "Science": 79
+    },
+    "total": 236,
+    "status": "Pass"
+  },
+  {
+    "id": 105,
+    "name": "Rahul Das",
+    "marks": {
+      "Math": 32,
+      "English": 40,
+      "Science": 35
+    },
+    "total": 107,
+    "status": "Fail"
+  },
+  {
+    "id": 106,
+    "name": "Nusrat Jahan",
+    "marks": {
+      "Math": 88,
+      "English": 90,
+      "Science": 84
+    },
+    "total": 262,
+    "status": "Pass"
+  },
+  {
+    "id": 107,
+    "name": "Ariful Islam",
+    "marks": {
+      "Math": 67,
+      "English": 72,
+      "Science": 70
+    },
+    "total": 209,
+    "status": "Pass"
+  },
+  {
+    "id": 108,
+    "name": "Fahim Shahriar",
+    "marks": {
+      "Math": 95,
+      "English": 85,
+      "Science": 98
+    },
+    "total": 278,
+    "status": "Pass"
+  },
+  {
+    "id": 109,
+    "name": "Ishrat Eva",
+    "marks": {
+      "Math": 58,
+      "English": 62,
+      "Science": 60
+    },
+    "total": 180,
+    "status": "Pass"
+  },
+  {
+    "id": 110,
+    "name": "Zayan Khan",
+    "marks": {
+      "Math": 81,
+      "English": 79,
+      "Science": 83
+    },
+    "total": 243,
+    "status": "Pass"
+  }
+]

@@ -1,0 +1,40 @@
+[
+  {
+    "id": "pkg-essential-701",
+    "name": "Essential Tier",
+    "badge":"low",
+    "price": 35.0,
+    "features": [
+      "24/7 Full Gym Floor Access",
+      "Standard Locker Room & Showers",
+      "New Member Orientation Session",
+      "No Long-term Contract Commitment",
+      "Access to Cardio & Weight Zones"
+    ]
+  },
+  {
+    "id": "pkg-power-802",
+    "name": "Power Plus",
+    "badge": "Most Popular",
+    "price": 65.0,
+    "features": [
+      "Everything in Essential Tier",
+      "Unlimited HIIT & Yoga Classes",
+      "Sauna & Steam Room Access"
+    ]
+  },
+  {
+    "id": "pkg-ultra-903",
+    "name": "Ultra Performance",
+    "badge": "High",
+    "price": 110.0,
+    "features": [
+      "Everything in Power Plus",
+      "1 Monthly Personal Training Session",
+      "Monthly Biometric Body Scanning",
+      "Priority Rack & Bench Reservations",
+      "Custom Nutrition & Macro Planning",
+      "Cold Plunge & Recovery Zone"
+    ]
+  }
+]
